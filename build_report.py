@@ -88,6 +88,8 @@ p("Основы статистики и визуализации данных", 
 story.append(Spacer(1, 1.0 * cm))
 p("Числовые характеристики, Matplotlib и Plotly", "Heading2")
 story.append(Spacer(1, 4.0 * cm))
+p("Репозиторий: <link href='https://github.com/PlootoNX/chislaki_lab3' color='blue'>github.com/PlootoNX/chislaki_lab3</link>", "Center")
+story.append(Spacer(1, 0.5 * cm))
 p("Выполнил: Осетров Ярослав", "Center")
 p("ИСУ: 558078", "Center")
 story.append(Spacer(1, 5.0 * cm))
