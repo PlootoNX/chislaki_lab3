@@ -1,0 +1,51 @@
+{
+  "seed": 67,
+  "iris_shape": [
+    150,
+    5
+  ],
+  "missing": 0,
+  "counts": {
+    "setosa": 50,
+    "versicolor": 50,
+    "virginica": 50
+  },
+  "largest_std_sample": "C",
+  "largest_iqr_iris": "petal_length",
+  "A_sorted_first": [
+    -3.001385442320322,
+    -2.9067255335780557,
+    -2.8689840944272897,
+    -2.6917105479925207,
+    -2.6867661976576587
+  ],
+  "A_sorted_last": [
+    2.5503194921096863,
+    2.586721007837546,
+    2.6420575705600315,
+    2.8189626828577596,
+    3.0925882192099516
+  ],
+  "proportions_le_4": {
+    "setosa": 1.0,
+    "versicolor": 0.32,
+    "virginica": 0.0
+  },
+  "max_correlation_pair": [
+    "petal_length",
+    "petal_width"
+  ],
+  "max_correlation": 0.9628654314027961,
+  "original_virginica_mean": 5.5520000000000005,
+  "original_virginica_median": 5.55,
+  "bootstrap_mean_std": 0.07891181469525649,
+  "bootstrap_median_std": 0.10677659500677673,
+  "bootstrap_mean_range": [
+    5.32,
+    5.81
+  ],
+  "bootstrap_median_range": [
+    5.1,
+    5.8
+  ]
+}
